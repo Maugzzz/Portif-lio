@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Maurício</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome (CDN gratuita) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body id="#top">
+  <!-- ===== SCROLL PROGRESS BAR ===== -->
+  <div id="progress-bar"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="logo">Maurício<span>Reis</span></div>
+  <ul class="nav-links">
+    <li><a href="#apresentacao" class="active">Sobre</a></li>
+    <li><a href="#habilidades">Habilidades</a></li>
+    <li><a href="#trabalho">Trabalho</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+
+  <!-- Switch de tema -->
+  <label class="theme-switch">
+    <input type="checkbox" id="theme-toggle">
+    <span class="slider"></span>
+  </label>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="hero">
+      <h1>Portfólio de Design</h1>
+      <p class="subtitle">Maurício Reis</p>
+      <button onclick="scrollToSection('contato')">Trabalhe comigo</button>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main>
+    <!-- ===== APRESENTAÇÃO COM FOTO ===== -->
+    <section id="apresentacao" class="fade-in">
+      <div class="apresentacao-container">
+        <img src="foto portifolio.jpg" alt="Foto de Caio Gomes">
+        <div class="apresentacao-texto">
+          <h2>Olá, eu sou Maurício!</h2>
+          <p>Sou estudante do curso técnico em <strong>Informática para Internet</strong>, apaixonado por tecnologia, design e desenvolvimento web. 
+Busco sempre aprender novas ferramentas e linguagens para criar sites modernos, responsivos e funcionais. 
+Aqui você encontra meus projetos, habilidades e experiências que mostram minha evolução como desenvolvedor.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HABILIDADES ===== -->
+    <section id="habilidades" class="fade-in">
+      <h2>Minhas Habilidades</h2>
+      <div class="grid">
+        <div class="card skill-card">
+          <i class="fa-brands fa-html5"></i>
+          <p>HTML</p>
+        </div>
+        <div class="card skill-card">
+          <i class="fa-brands fa-css3-alt"></i>
+          <p>CSS</p>
+        </div>
+        <div class="card skill-card">
+          <i class="fa-brands fa-js"></i>
+          <p>JavaScript</p>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- ===== TRABALHO ===== -->
+    <section id="trabalho" class="fade-in">
+      <h2>Meu Trabalho</h2>
+      <div class="grid">
+        <div class="card img-card">
+          <img src="https://picsum.photos/400/250?random=4" alt="Bar Fattys">
+          <p>Letreiro em neon para o Bar Fattys</p>
+        </div>
+        <div class="card img-card">
+          <img src="https://picsum.photos/400/250?random=5" alt="San Diego Modas">
+          <p>Letreiro para San Diego Modas</p>
+        </div>
+        <div class="card img-card">
+          <img src="https://picsum.photos/400/250?random=6" alt="Bar do Lê">
+          <p>Letreiro em neon para o Bar do Lê</p>
+        </div>
+      </div>
+    </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section id="contato" class="fade-in">
+    <h2>Entre em Contato</h2>
+    <div class="contato-container">
+      <p><i class="fa-solid fa-phone"></i> <strong>(55) 11 96905-1994</strong></p>
+      <p><i class="fa-solid fa-envelope"></i> <strong>maumaureispaulino@gmail.com</strong></p>
+
+    </div>
+  </section>
+
+ <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2025 - Meu Portfólio. Todos os direitos reservados.</p>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/seuusuario" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://github.com/seuusuario" target="_blank"><i class="fa-brands fa-github"></i></a>
+      <a href="#top"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
